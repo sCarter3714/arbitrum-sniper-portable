@@ -1,0 +1,7 @@
+{
+  "package": "arbitrum-sniper-portable",
+  "target": "Arbitrum",
+  "version": "v2.5.5",
+  "arch": "x86_64",
+  "salt": "0fa389"
+}
